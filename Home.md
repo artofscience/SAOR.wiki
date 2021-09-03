@@ -9,7 +9,7 @@ The abstract "Problem" class can be used to set up an optimization problem. Key 
 A short example of how to use the Problem class:
 
 X2: min(x) x.x s.t. 1 < x_i < 2 for all i=1,...,n
-
+"""
 class X2(Problem):
 def __init__(self, n):
 self.n = n
@@ -25,7 +25,6 @@ return 2*x
 
 def ddg(self, x):
 return 2*np.ones_like(x)
-
-
+"""
 
 
