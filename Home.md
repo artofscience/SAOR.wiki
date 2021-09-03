@@ -11,7 +11,9 @@ A short example of how to use the Problem class:
 X2: min(x) x.x s.t. 1 < x_i < 2 for all i=1,...,n
 
 `class X2(Problem):`
+
 `def __init__(self, n):`
+
 `self.n = n`
 `self.m = 0`
 `self.x_min = np.ones(n,1)`
