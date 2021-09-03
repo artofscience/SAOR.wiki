@@ -9,22 +9,22 @@ The abstract "Problem" class can be used to set up an optimization problem. Key 
 A short example of how to use the Problem class:
 
 X2: min(x) x.x s.t. 1 < x_i < 2 for all i=1,...,n
-"""
-class X2(Problem):
-def __init__(self, n):
-self.n = n
-self.m = 0
-self.x_min = np.ones(n,1)
-self.x_max = 2*np.ones(n,1)
 
-def g(self, x):
-return np.sum(x**2)
+`class X2(Problem):`
+`def __init__(self, n):`
+`self.n = n`
+`self.m = 0`
+`self.x_min = np.ones(n,1)`
+`self.x_max = 2*np.ones(n,1)`
 
-def dg(self, x):
-return 2*x
+`def g(self, x):`
+`return np.sum(x**2)`
 
-def ddg(self, x):
-return 2*np.ones_like(x)
-"""
+`def dg(self, x):`
+`return 2*x`
+
+`def ddg(self, x):`
+`return 2*np.ones_like(x)`
+
 
 
