@@ -8,7 +8,7 @@ The abstract "Problem" class can be used to set up an optimization problem. Key 
 
 Consider the optimization problem:
 
-$ x \cdot x$
+x * x
 
 X2: min(x) x.x s.t. 1 < x_i < 2 for all i=1,...,n
 
