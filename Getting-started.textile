@@ -8,8 +8,6 @@ The abstract "Problem" class can be used to set up an optimization problem. Key 
 
 Consider the optimization problem:
 
-x * x
-
 X2: min(x) x.x s.t. 1 < x_i < 2 for all i=1,...,n
 
 An example implementation is 
@@ -17,9 +15,19 @@ An example implementation is
 ```
 class X2(Problem):
 
-def __init(self):
-self.x_min = 0
-self.x_max = 1
+def __init(self,x0=2*np.ones(10,1)):
+self.x0 = x0
+self.n = np.size(x0)
+self.m = 0
+self.x_min = np.ones(n,1)
+self.x_max = 10*np.ones(n,1)
+
+def g(self, x): return np.dot(x, x)
+
+def dg(self, x): return 2*x
+
+def ddg(self, x): return 2*np.ones_like(x)
+
 ```
 
 
