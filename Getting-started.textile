@@ -30,5 +30,6 @@ def ddg(self, x): return 2*np.ones_like(x)
 
 ```
 
+This problem is obviously very simple, and there would be no need to use SAO to solve this problem. However, it serves the purpose for now. Note the problem may be very complex, such as the topology optimization problems that can be found in LINK.
 
 
